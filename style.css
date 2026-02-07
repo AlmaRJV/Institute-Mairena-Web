@@ -1,0 +1,475 @@
+/* Elimina márgenes por defecto y define fuente general */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #bfe2ca;
+}
+
+/* Estilo del menú */
+nav {
+    background-color: #000000;
+    padding: 15px 0;
+    position: fixed;     /* Mantiene el menú fijo */
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Lista del menú */
+nav ul {
+    list-style: none;        /* Quita viñetas */
+    display: flex;           /* Acomoda en fila */
+    justify-content: center; /* Centra el menú */
+    margin: 0;
+    padding: 0;
+}
+
+/* Elementos del menú */
+nav ul li {
+    margin: 0 20px;
+}
+
+/* Enlaces del menú */
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+nav a:hover {
+  color: #f8bf03; /* Color dorado al pasar el cursor */
+}
+
+/* Banner principal */
+header {
+    background-color: #ffffff;
+    color: white;
+    text-align: center;
+    padding: 140px 20px 100px;
+}
+
+/* Contenedor principal */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Secciones */
+.section {
+    background: #A3C1AD;
+    padding: 30px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+/* Oculta secciones */
+.vista {
+    display: none;
+}
+
+/* Muestra la sección activa */
+.vista.activa {
+    display: block;
+}
+
+/* Formulario */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Campos del formulario */
+.formulario input,
+.formulario textarea {
+    padding: 8px;
+    font-size: 14px;
+}
+
+/* Botón */
+.formulario button {
+    padding: 10px;
+    background-color: #000000;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Contenedor del mapa */
+.mapa {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.op {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Estilo del mapa */
+.mapa iframe {
+    width: 80%;
+    max-width: 700px;
+    height: 350px;
+    border: 0;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+/* Pie de página */
+footer {
+    background: #070707;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+/* ----------------- */
+
+.carrusel {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  margin: auto;
+  overflow: hidden;
+}
+
+.carrusel-imagen {
+  display: none;
+  text-align: center;
+}
+
+.carrusel-imagen img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+.carrusel-imagen.activa {
+  display: block;
+  animation: fade 0.8s ease; /* transición suave */
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.controles {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.controles button {
+  padding: 8px 12px;
+  margin: 0 5px;
+  background: #2c3e50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.controles button:hover {
+  background: #1abc9c;
+}
+/* --------------------------------- */
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+/* Banner principal */
+.banner {
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ 
+/* Estilo común para imágenes */
+.imagen {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+ 
+/* Imagen superior */
+.imagen-superior {
+    background-image: url("Imagenes/foto\ 1.png");
+}
+ 
+/* Imagen inferior */
+.imagen-inferior {
+    background-image: url("Imagenes/foto\ 2.png");
+}
+ 
+/* Contenido central */
+.contenido {
+    background-color:#000000; /* Fondo oscuro */
+    color: #ffffff;
+    padding: 30px;
+    text-align: justify;
+}
+ 
+/* Texto */
+.contenido p {
+    max-width: 900px;
+    margin: auto;
+    line-height: 1.6;
+    font-size: 16px;
+}
+ 
+.galeria-arte {
+    text-align: center; /* centra el grupo */
+}
+ 
+.galeria-arte img {
+    display: inline-block; /* horizontal solo aquí */
+    margin: 0 15px;
+}
+
+        /* ===== Contenedor de los módulos ===== */
+        .contenedor {
+            display: flex; /* Coloca módulos en fila */
+            justify-content: space-around; /* Espacio entre módulos */
+            padding: 40px;
+            gap: 25px; /* Separación entre módulos */
+        }
+
+        /* ===== Estilo base de cada módulo ===== */
+        .modulo {
+            background-color: #ffffff; /* Fondo blanco */
+            border-radius: 15px; /* Bordes redondeados */
+            padding: 25px;
+            width: 30%; /* Ancho del módulo */
+            box-shadow: 0 6px 12px rgba(0,0,0,0.08); /* Sombra suave */
+        }
+
+        /* ===== Colores superiores de cada módulo ===== */
+        .modulo:nth-child(1) {
+            border-top: 8px solid #d7a80e;
+        }
+
+        .modulo:nth-child(2) {
+            border-top: 8px solid #d7a80e;
+        }
+
+        .modulo:nth-child(3) {
+            border-top: 8px solid #d7a80e;
+        }
+
+        /* ===== Títulos de los módulos ===== */
+        .modulo h2 {
+            text-align: center;
+            color: #000000;
+        }
+
+        /* ===== Texto de los módulos ===== */
+        .modulo p {
+            color: #000000;
+            text-align: justify;
+        }
+
+        /* ===== Imágenes adaptables ===== */
+        .modulo img {
+            width: 100%;          /* Ocupa todo el ancho del módulo */
+            height: auto;         /* Mantiene proporción */
+            border-radius: 12px;  /* Bordes suaves */
+            margin-bottom: 15px;  /* Espacio debajo de la imagen */
+            object-fit: cover;   /* Evita deformaciones */
+        }
+
+        /* ===== Diseño responsivo (celulares y tablets) ===== */
+        @media (max-width: 900px) {
+            .contenedor {
+                flex-direction: column; /* Módulos en columna */
+                align-items: center;
+            }
+
+            .modulo {
+                width: 85%; /* Más ancho en pantallas pequeñas */
+            }
+        }
+
+/* ========================= */
+/* LISTA PRINCIPAL           */
+/* ========================= */
+.hList{
+    list-style:none;       /* Quita viñetas */
+    display:flex;          /* Menú horizontal */
+    gap:0;                 /* Sin espacio entre menús */
+}
+
+/* ========================= */
+/* ENLACES                   */
+/* ========================= */
+a{
+    text-decoration:none;  /* Quita subrayado */
+    color:inherit;         /* Hereda color */
+}
+
+/* ========================= */
+/* CONTENEDOR MENÚ           */
+/* ========================= */
+.menu{
+    display:block;         /* Bloque */
+    position:relative;     /* Referencia para submenú */
+    cursor:pointer;        /* Cursor tipo botón */
+}
+
+/* ========================= */
+/* TÍTULO DEL MENÚ           */
+/* ========================= */
+.menu-title{
+    width:180px;           /* Ancho del botón */
+    height:45px;           /* Alto */
+    padding-top:12px;      /* Espacio interno */
+    background:#292828;    /* Color base */
+    color:#fff;            /* Texto blanco */
+    text-align:center;     /* Texto centrado */
+    font-weight:bold;      /* Negritas */
+    text-transform:capitalize; /* Minusculas */
+    position:relative;
+    transition:0.3s;
+}
+
+/* ========================= */
+/* FLECHA SUPERIOR           */
+/* ========================= */
+.menu-title::before{
+    content:"";
+    position:absolute;
+    top:100%;
+    left:0;
+    border-top:6px solid #832424;
+    border-left:90px solid transparent;
+    border-right:90px solid transparent;
+    transition:0.3s;
+}
+
+/* ========================= */
+/* FLECHA INFERIOR           */
+/* ========================= */
+.menu-title::after{
+    content:"";
+    position:absolute;
+    bottom:0;
+    left:0;
+    border-left:90px solid transparent;
+    border-right:90px solid transparent;
+    border-bottom:0 solid #ebebeb;
+    transition:0.3s;
+}
+
+/* ========================= */
+/* EFECTO HOVER              */
+/* ========================= */
+.menu:hover .menu-title{
+    background:#d7a80e;    /* Cambio de color */
+}
+
+/* Oculta flecha superior */
+.menu:hover .menu-title::before{
+    border-top-width:0;
+}
+
+/* Muestra flecha inferior */
+.menu:hover .menu-title::after{
+    border-bottom-width:6px;
+}
+
+/* ========================= */
+/* COLORES POR MENÚ          */
+/* ========================= */
+.menu-title_2nd{background:#000000;}
+.menu-title_3rd{background:#292828;}
+.menu-title_4th{background:#000000;}
+
+/* ========================= */
+/* SUBMENÚ                   */
+/* ========================= */
+.menu-dropdown{
+    position:absolute;     /* Debajo del título */
+    top:100%;              /* Justo abajo */
+    width:100%;            /* Mismo ancho */
+    background:#ebebeb;
+    padding:15px 0;
+    list-style:none;
+    transition:0.4s;
+    z-index:10;
+}
+
+/* Flecha submenú */
+.menu-dropdown::after{
+    content:"";
+    position:absolute;
+    top:100%;
+    left:0;
+    border-top:6px solid #ebebeb;
+    border-left:90px solid transparent;
+    border-right:90px solid transparent;
+}
+
+/* ========================= */
+/* ELEMENTOS SUBMENÚ         */
+/* ========================= */
+.menu-dropdown li{
+    height:32px;
+    padding:6px 12px;
+    white-space:nowrap;
+    transition:0.3s;
+}
+
+/* Hover en opción */
+.menu-dropdown li:hover{
+    background:rgba(0,0,0,0.1);
+}
+
+/* ========================= */
+/* ESTADO CERRADO            */
+/* ========================= */
+.menu:not(:hover) .menu-dropdown{
+    padding:4px 0;
+    background:#ddd;
+}
+
+/* Oculta elementos */
+.menu:not(:hover) .menu-dropdown li{
+    height:0;
+    padding:0;
+    visibility:hidden;
+    color:transparent;
+}
+
+.logo {
+  color: rgb(244, 247, 245); /* Color del texto del logo */
+  font-size: 1.5rem; /* Tamaño del texto */
+  font-weight: bold; /* Texto en negrita */
+}
+
+nav ul {
+  display: flex; /* Menú horizontal */
+  list-style: none; /* Quita los puntos de la lista */
+  gap: 2rem; /* Espacio entre enlaces */
+}
+
+
+
+
+        
+
+
+
+
+
+      
+
+
+        
+
+
+
